@@ -13,8 +13,21 @@
   <link rel="stylesheet" href="assets/css/siap.css">
   <script src="assets/js/siap.js" defer></script>
 </head>
-<body>
-<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+<body class="siap">
+<a class="siap-skip" href="#isi">Langsung ke isi halaman</a>
+
+<!-- Integration: remove this <header> when the page is placed inside the Ditsama site template. -->
+<header class="siap-site-head">
+  <div class="siap-wrap siap-site-head__in">
+    <a class="siap-brand" href="https://ditsama.itb.ac.id/">
+      <img class="siap-brand__itb" src="assets/img/itb-logo.png" width="44" height="44" alt="">
+      <img class="siap-brand__dpb" src="assets/img/ditsama-mark.png" width="206" height="140" alt="">
+      <span class="siap-brand__text"><strong>Direktorat Persiapan Bersama</strong><span>Institut Teknologi Bandung</span></span>
+    </a>
+  </div>
+</header>
+
+<svg width="0" height="0" class="siap-sprite" aria-hidden="true" focusable="false">
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
@@ -26,63 +39,57 @@
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.3 18.5z"/><path d="M9.2 9.3c.3 2.4 2.1 4.3 4.6 4.8l.9-1 1.6.7-.3 1.6c-3.7.2-7.4-3.3-7.4-7.2l1.6-.4.7 1.6z"/></symbol>
   <symbol id="i-camera" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></symbol>
 </svg>
-
-<a class="skip" href="#isi">Langsung ke isi halaman</a>
-
-<!-- Integration: remove this <header> when the page is placed inside the Ditsama site template. -->
-<header class="site-head">
-  <div class="wrap site-head__in">
-    <a class="brand" href="https://ditsama.itb.ac.id/">
-      <img class="brand__itb" src="assets/img/itb-logo.png" width="44" height="44" alt="">
-      <img class="brand__dpb" src="assets/img/ditsama-mark.png" width="206" height="140" alt="">
-      <span class="brand__text"><strong>Direktorat Persiapan Bersama</strong><span>Institut Teknologi Bandung</span></span>
-    </a>
-  </div>
-</header>
-
 <main id="isi">
-  <section class="hero" aria-labelledby="judul">
-    <div class="wrap hero__in">
-      <div class="hero__copy">
-        <h1 id="judul" class="hero__title">Penasaran rasanya kuliah di ITB? <span>4 pekan bisa menjawab semua pertanyaanmu.</span></h1>
-        <p class="hero__lede"><strong>SIAP ITB (Sekolah Intensif Akademik Pra-ITB)</strong> adalah program resmi Direktorat Persiapan Bersama (Ditsama) ITB selama 4 pekan yang membekali kamu dengan fondasi Matematika, Fisika, dan Kimia yang dibutuhkan sebelum dunia perkuliahan di ITB benar-benar dimulai.</p>
-        <ul class="hero__facts">
+  <aside class="siap-promo-bar siap-reg-open" aria-label="Promo pendaftaran">
+    <div class="siap-wrap siap-promo-bar__in">
+      <p class="siap-promo-bar__text"><strong>Promo potongan Rp500.000</strong>
+        <span class="siap-when-early">Pilih salah satu: Daftar Awal (early bird) hingga 05 Desember 2026, atau Potongan Mitra.</span>
+        <span class="siap-when-ended" hidden>Lewat Potongan Mitra.</span>
+      </p>
+      <a class="siap-promo-bar__link" href="#promo">Lihat ketentuan promo</a>
+    </div>
+  </aside>
+  <section class="siap-hero" aria-labelledby="judul">
+    <div class="siap-wrap siap-hero__in">
+      <div class="siap-hero__copy">
+        <h1 id="judul" class="siap-hero__title">Penasaran rasanya kuliah di ITB? <span>4 pekan bisa menjawab semua pertanyaanmu.</span></h1>
+        <p class="siap-hero__lede"><strong>SIAP ITB (Sekolah Intensif Akademik Pra-ITB)</strong> adalah program resmi Direktorat Persiapan Bersama (Ditsama) ITB selama 4 pekan yang membekali kamu dengan fondasi Matematika, Fisika, dan Kimia yang dibutuhkan sebelum dunia perkuliahan di ITB benar-benar dimulai.</p>
+        <ul class="siap-hero__facts">
           <li><strong>09–31 Januari 2027</strong></li>
           <li>Setiap Sabtu–Minggu</li>
           <li>Daring lewat Zoom dan Edunex ITB</li>
         </ul>
-        <p class="hero__who">Untuk siswa SMA/MA sederajat, kelas X, XI, dan XII.</p>
+        <p class="siap-hero__who">Untuk siswa SMA/MA sederajat, kelas X, XI, dan XII.</p>
 
-        <div class="reg-open">
-          <div class="cta-row">
-            <a class="btn btn--mint" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Internasional <span class="btn__price">Rp2.000.000</span></a>
-            <a class="btn btn--ghost" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Reguler <span class="btn__price">Rp1.500.000</span></a>
+        <div class="siap-reg-open">
+          <div class="siap-cta-row">
+            <a class="siap-btn siap-btn--mint" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Internasional <span class="siap-btn__price">Rp2.000.000</span></a>
+            <a class="siap-btn siap-btn--ghost" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Reguler <span class="siap-btn__price">Rp1.500.000</span></a>
           </div>
-          <p class="hero__note">
-            <span class="when-early">Daftar awal (early bird): potongan Rp500.000 kalau daftar paling lambat 05 Desember 2026.</span>
+          <p class="siap-hero__note">
             Pendaftaran ditutup 14 Desember 2026.
           </p>
         </div>
-        <div class="reg-closed" hidden>
-          <p class="closed-note">Pendaftaran SIAP ITB 2027 sudah ditutup pada 14 Desember 2026. Ada pertanyaan? <a href="#kontak">Hubungi panitia</a>.</p>
+        <div class="siap-reg-closed" hidden>
+          <p class="siap-closed-note">Pendaftaran SIAP ITB 2027 sudah ditutup pada 14 Desember 2026. Ada pertanyaan? <a href="#kontak">Hubungi panitia</a>.</p>
         </div>
 
-        <a class="hero__more" href="#kenapa">Pelajari lebih lanjut <svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></a>
+        <a class="siap-hero__more" href="#kenapa">Pelajari lebih lanjut <svg class="siap-ic" aria-hidden="true"><use href="#i-down"/></svg></a>
       </div>
 
-      <figure class="hero__photos">
-        <img class="hero__photo hero__photo--main" src="assets/img/siap2026-kelas.jpg" width="1368" height="553" alt="Siswa mengangkat tangan untuk bertanya di kelas SIAP ITB 2026" fetchpriority="high">
-        <img class="hero__photo" src="assets/img/siap2026-dosen.jpg" width="616" height="264" alt="Dosen ITB menjelaskan reaksi kimia di papan tulis" loading="lazy">
-        <img class="hero__photo" src="assets/img/siap2026-aula.jpg" width="616" height="264" alt="Peserta SIAP ITB 2026 berfoto bersama di ruang kuliah" loading="lazy">
+      <figure class="siap-hero__photos">
+        <img class="siap-hero__photo siap-hero__photo--main" src="assets/img/siap2026-kelas.jpg" width="1368" height="553" alt="Siswa mengangkat tangan untuk bertanya di kelas SIAP ITB 2026" fetchpriority="high">
+        <img class="siap-hero__photo" src="assets/img/siap2026-dosen.jpg" width="616" height="264" alt="Dosen ITB menjelaskan reaksi kimia di papan tulis" loading="lazy">
+        <img class="siap-hero__photo" src="assets/img/siap2026-aula.jpg" width="616" height="264" alt="Peserta SIAP ITB 2026 berfoto bersama di ruang kuliah" loading="lazy">
         <figcaption>Dokumentasi SIAP ITB 2026</figcaption>
       </figure>
     </div>
   </section>
 
-  <div class="wrap body">
-    <nav class="qnav" aria-label="Pertanyaan di halaman ini">
-      <p class="qnav__title">Pertanyaanmu</p>
-      <ol class="qnav__list">
+  <div class="siap-wrap siap-body">
+    <nav class="siap-qnav" aria-label="Pertanyaan di halaman ini">
+      <p class="siap-qnav__title">Pertanyaanmu</p>
+      <ol class="siap-qnav__list">
         <li><a href="#kenapa">Seperti apa kuliah di ITB?</a></li>
         <li><a href="#program">Apa itu SIAP ITB?</a></li>
         <li><a href="#kurikulum">Belajar apa saja?</a></li>
@@ -97,74 +104,74 @@
       </ol>
     </nav>
 
-    <div class="answers">
+    <div class="siap-answers">
 
-      <section id="kenapa" class="q" aria-labelledby="h-kenapa">
-        <h2 id="h-kenapa" class="q__title">Kamu penasaran kuliah di ITB itu seperti apa?</h2>
-        <div class="prose">
+      <section id="kenapa" class="siap-q" aria-labelledby="h-kenapa">
+        <h2 id="h-kenapa" class="siap-q__title">Kamu penasaran kuliah di ITB itu seperti apa?</h2>
+        <div class="siap-prose">
           <p>Banyak siswa SMA membayangkan ITB dari cerita senior, video YouTube, atau postingan Instagram. Tapi tidak ada yang bisa menggantikan pengalaman langsung duduk di kelas yang sama, belajar dari dosen yang sama, dan mengerjakan soal yang sama dengan mahasiswa ITB.</p>
-          <p class="say"><span>SIAP ITB memberi kamu pengalaman itu.</span></p>
+          <p class="siap-say"><span>SIAP ITB memberi kamu pengalaman itu.</span></p>
           <p>Selama 4 pekan, kamu akan belajar Matematika, Fisika, dan Kimia langsung dari dosen ITB, bukan dengan cara yang biasa kamu temui di SMA, tapi dengan cara berpikir yang dipakai di perguruan tinggi teknik terbaik Indonesia. Kamu akan tahu persis apa yang diharapkan ITB dari calon mahasiswanya, dan kamu akan pulang dengan gambaran yang jauh lebih jelas tentang apakah ITB adalah tempat yang tepat untukmu.</p>
         </div>
-        <figure class="shot">
+        <figure class="siap-shot">
           <img src="assets/img/siap2026-zoom.jpg" width="2274" height="584" alt="Tampilan kelas daring di Zoom: materi selang terbuka dan tertutup di sebelah kiri, wajah peserta di sebelah kanan" loading="lazy">
           <figcaption>Kelas daring lewat Zoom: materi dosen di kiri, peserta di kanan.</figcaption>
         </figure>
-        <div class="fit">
-          <h3 class="fit__title">Cocok untuk kamu yang</h3>
-          <ul class="ticks">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ingin memperkuat Matematika, Fisika, dan Kimia (Sains dan Teknik)</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tertarik dengan bidang Bisnis (SBM) atau Seni dan Desain (FSRD)</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ingin merasakan pengalaman kuliah dan pembelajaran di ITB</li>
+        <div class="siap-fit">
+          <h3 class="siap-fit__title">Cocok untuk kamu yang</h3>
+          <ul class="siap-ticks">
+            <li><svg class="siap-ic" aria-hidden="true"><use href="#i-check"/></svg>Ingin memperkuat Matematika, Fisika, dan Kimia (Sains dan Teknik)</li>
+            <li><svg class="siap-ic" aria-hidden="true"><use href="#i-check"/></svg>Tertarik dengan bidang Bisnis (SBM)</li>
+            <li><svg class="siap-ic" aria-hidden="true"><use href="#i-check"/></svg>Ingin merasakan pengalaman kuliah dan pembelajaran di ITB</li>
           </ul>
         </div>
       </section>
 
-      <section id="program" class="q" aria-labelledby="h-program">
-        <h2 id="h-program" class="q__title">Apa itu SIAP ITB?</h2>
-        <div class="prose">
+      <section id="program" class="siap-q" aria-labelledby="h-program">
+        <h2 id="h-program" class="siap-q__title">Apa itu SIAP ITB?</h2>
+        <div class="siap-prose">
           <p>SIAP ITB adalah program penguatan akademik intensif selama 4 pekan yang dirancang secara khusus oleh Direktorat Persiapan Bersama Institut Teknologi Bandung. Program ini menjawab satu pertanyaan sederhana:</p>
         </div>
-        <blockquote class="pull"><p>Apa yang perlu dikuasai seseorang sebelum menjalani semester pertama di ITB?</p></blockquote>
-        <div class="prose">
+        <blockquote class="siap-pull"><p>Apa yang perlu dikuasai seseorang sebelum menjalani semester pertama di ITB?</p></blockquote>
+        <div class="siap-prose">
           <p><strong>Jawabannya:</strong> fondasi yang kuat dalam Matematika, Fisika, dan Kimia dipelajari dengan pendekatan perguruan tinggi, bukan sekadar hafalan ujian.</p>
         </div>
 
-        <h3 class="sub">Tiga hal yang membedakan SIAP ITB dari program lain</h3>
-        <div class="diff">
-          <article class="diff__item diff__item--lead">
+        <h3 class="siap-sub">Tiga hal yang membedakan SIAP ITB dari program lain</h3>
+        <div class="siap-diff">
+          <article class="siap-diff__item siap-diff__item--lead">
             <img src="assets/img/siap2026-dosen.jpg" width="616" height="264" alt="" loading="lazy">
             <div>
               <h4>Belajar dari Dosen ITB, Bukan dari Buku</h4>
               <p>Setiap sesi diajarkan langsung oleh dosen ITB yang sama yang mengajar mata kuliah Tahun Pertama. Kamu tidak hanya mempelajari materinya tetapi kamu mempelajari cara berpikirnya.</p>
             </div>
           </article>
-          <article class="diff__item">
+          <article class="siap-diff__item">
             <h4>Kurikulum Berbasis Topik PKA Resmi ITB</h4>
             <p>Materi dirancang berdasarkan topik resmi PKA (Pemetaan Kesiapan Akademik) ITB, bukan generalisasi. Setiap jam yang kamu habiskan di SIAP ITB langsung relevan dengan apa yang akan diuji di PKA.</p>
           </article>
-          <article class="diff__item">
+          <article class="siap-diff__item">
             <h4>45 Jam yang Setara 1 SKS</h4>
             <p>Bagi siswa yang dinyatakan lulus evaluasi, dan kemudian diterima sebagai mahasiswa ITB, hasil pembelajaran program ini berpotensi diakui setara dengan 1 SKS (satuan kredit semester) melalui mekanisme pengakuan kredit akademik yang berlaku di ITB.</p>
           </article>
         </div>
       </section>
 
-      <section id="kurikulum" class="q" aria-labelledby="h-kurikulum">
-        <h2 id="h-kurikulum" class="q__title">Belajar apa saja?</h2>
-        <div class="prose">
+      <section id="kurikulum" class="siap-q" aria-labelledby="h-kurikulum">
+        <h2 id="h-kurikulum" class="siap-q__title">Belajar apa saja?</h2>
+        <div class="siap-prose">
           <p>Kurikulum 45 jam SIAP ITB dirancang langsung berbasis topik PKA resmi Direktorat Persiapan Bersama ITB. Kalkulus sengaja tidak dimasukkan agar program relevan untuk siswa.</p>
-          <p class="small">Kamu memilih satu jalur saat mendaftar. <strong>Sinkron</strong> artinya kelas langsung lewat Zoom bersama dosen. <strong>Asinkron</strong> artinya belajar mandiri lewat video di Edunex ITB. 1 JP (jam pelajaran) = 50 menit.</p>
+          <p class="siap-small">Kamu memilih satu jalur saat mendaftar. <strong>Sinkron</strong> artinya kelas langsung lewat Zoom bersama dosen. <strong>Asinkron</strong> artinya belajar mandiri lewat video di Edunex ITB. 1 JP (jam pelajaran) = 50 menit.</p>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="Pilih jalur peminatan" data-tabs>
+        <div class="siap-tabs" role="tablist" aria-label="Pilih jalur peminatan" data-tabs>
           <button type="button" role="tab" id="tab-k-saintek" aria-controls="k-saintek" aria-selected="true" data-track="saintek">Saintek <span>3 mata pelajaran</span></button>
-          <button type="button" role="tab" id="tab-k-sbm" aria-controls="k-sbm" aria-selected="false" tabindex="-1" data-track="sbm">SBM &amp; FSRD <span>Matematika Bisnis</span></button>
+          <button type="button" role="tab" id="tab-k-sbm" aria-controls="k-sbm" aria-selected="false" tabindex="-1" data-track="sbm">SBM <span>Matematika Bisnis</span></button>
         </div>
 
-        <div class="panel" id="k-saintek" role="tabpanel" aria-labelledby="tab-k-saintek" data-panel="saintek">
-          <div class="subjects">
-            <article class="subject subject--mat">
+        <div class="siap-panel" id="k-saintek" role="tabpanel" aria-labelledby="tab-k-saintek" data-panel="saintek">
+          <div class="siap-subjects">
+            <article class="siap-subject siap-subject--mat">
               <h3>Matematika <span>15 jam: 10 sinkron + 5 asinkron</span></h3>
               <ul>
                 <li>Bilangan Real, Persamaan Linear, dan Persamaan Kuadrat</li>
@@ -174,7 +181,7 @@
                 <li>Matriks</li>
               </ul>
             </article>
-            <article class="subject subject--fis">
+            <article class="siap-subject siap-subject--fis">
               <h3>Fisika <span>15 jam: 10 sinkron + 5 asinkron</span></h3>
               <ul>
                 <li>Kinematika</li>
@@ -183,7 +190,7 @@
                 <li>Impuls dan Momentum</li>
               </ul>
             </article>
-            <article class="subject subject--kim">
+            <article class="siap-subject siap-subject--kim">
               <h3>Kimia <span>15 jam: 10 sinkron + 5 asinkron</span></h3>
               <ul>
                 <li>Atom, Lambang Unsur, dan Tata Nama Senyawa</li>
@@ -194,10 +201,10 @@
             </article>
           </div>
         </div>
-        <div class="panel" id="k-sbm" role="tabpanel" aria-labelledby="tab-k-sbm" data-panel="sbm" hidden>
-          <p class="panel__note">Untuk kamu yang tertarik pada bidang SBM (Sekolah Bisnis dan Manajemen) dan FSRD (Fakultas Seni Rupa dan Desain), pembelajaran hanya bidang Matematika Bisnis dengan jumlah jam pelajaran setara 45 jam.</p>
-          <div class="subjects subjects--one">
-            <article class="subject subject--bis">
+        <div class="siap-panel" id="k-sbm" role="tabpanel" aria-labelledby="tab-k-sbm" data-panel="sbm" hidden>
+          <p class="siap-panel__note">Untuk kamu yang tertarik pada bidang SBM (Sekolah Bisnis dan Manajemen), pembelajaran hanya bidang Matematika Bisnis dengan jumlah jam pelajaran setara 45 jam.</p>
+          <div class="siap-subjects siap-subjects--one">
+            <article class="siap-subject siap-subject--bis">
               <h3>Matematika Bisnis <span>45 jam: 30 sinkron + 15 asinkron</span></h3>
               <ul>
                 <li>Fondasi berpikir kuantitatif</li>
@@ -211,162 +218,162 @@
         </div>
       </section>
 
-      <section id="jadwal" class="q" aria-labelledby="h-jadwal">
-        <h2 id="h-jadwal" class="q__title">Kapan kelasnya?</h2>
-        <div class="prose">
+      <section id="jadwal" class="siap-q" aria-labelledby="h-jadwal">
+        <h2 id="h-jadwal" class="siap-q__title">Kapan kelasnya?</h2>
+        <div class="siap-prose">
           <p>Empat akhir pekan, 09–31 Januari 2027. Sabtu jadi hari kuliah utama, Minggu lebih singkat untuk penguatan. Minggu terakhir untuk ujian akhir dan penutupan.</p>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="Jadwal untuk jalur" data-tabs>
+        <div class="siap-tabs" role="tablist" aria-label="Jadwal untuk jalur" data-tabs>
           <button type="button" role="tab" id="tab-j-saintek" aria-controls="j-saintek" aria-selected="true" data-track="saintek">Saintek</button>
-          <button type="button" role="tab" id="tab-j-sbm" aria-controls="j-sbm" aria-selected="false" tabindex="-1" data-track="sbm">SBM &amp; FSRD</button>
+          <button type="button" role="tab" id="tab-j-sbm" aria-controls="j-sbm" aria-selected="false" tabindex="-1" data-track="sbm">SBM</button>
         </div>
 
-        <div class="panel" id="j-saintek" role="tabpanel" aria-labelledby="tab-j-saintek" data-panel="saintek">
-          <ol class="weeks">
-            <li class="week"><h3>Pekan 1</h3>
-              <div class="day"><p class="day__date">Sabtu, 09 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
-              <div class="day day--sun"><p class="day__date">Minggu, 10 Januari 2027 <time>08.00–09.40</time></p><p>Fisika (2 JP)</p></div>
+        <div class="siap-panel" id="j-saintek" role="tabpanel" aria-labelledby="tab-j-saintek" data-panel="saintek">
+          <ol class="siap-weeks">
+            <li class="siap-week"><h3>Pekan 1</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 09 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
+              <div class="siap-day siap-day--sun"><p class="siap-day__date">Minggu, 10 Januari 2027 <time>08.00–09.40</time></p><p>Fisika (2 JP)</p></div>
             </li>
-            <li class="week"><h3>Pekan 2</h3>
-              <div class="day"><p class="day__date">Sabtu, 16 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
-              <div class="day day--sun"><p class="day__date">Minggu, 17 Januari 2027 <time>08.00–09.40</time></p><p>Kimia (2 JP)</p></div>
+            <li class="siap-week"><h3>Pekan 2</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 16 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
+              <div class="siap-day siap-day--sun"><p class="siap-day__date">Minggu, 17 Januari 2027 <time>08.00–09.40</time></p><p>Kimia (2 JP)</p></div>
             </li>
-            <li class="week"><h3>Pekan 3</h3>
-              <div class="day"><p class="day__date">Sabtu, 23 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
-              <div class="day day--sun"><p class="day__date">Minggu, 24 Januari 2027 <time>08.00–09.40</time></p><p>Matematika (2 JP)</p></div>
+            <li class="siap-week"><h3>Pekan 3</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 23 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
+              <div class="siap-day siap-day--sun"><p class="siap-day__date">Minggu, 24 Januari 2027 <time>08.00–09.40</time></p><p>Matematika (2 JP)</p></div>
             </li>
-            <li class="week"><h3>Pekan 4</h3>
-              <div class="day"><p class="day__date">Sabtu, 30 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
-              <div class="day day--final"><p class="day__date">Minggu, 31 Januari 2027 <time>08.00–11.40</time></p><p>Ujian Akhir + Penutupan</p></div>
-            </li>
-          </ol>
-        </div>
-        <div class="panel" id="j-sbm" role="tabpanel" aria-labelledby="tab-j-sbm" data-panel="sbm" hidden>
-          <ol class="weeks">
-            <li class="week"><h3>Pekan 1</h3>
-              <div class="day"><p class="day__date">Sabtu, 09 Januari 2027 <time>08.00–14.40</time></p><p>Fondasi Berpikir Kuantitatif</p></div>
-              <div class="day day--sun"><p class="day__date">Minggu, 10 Januari 2027 <time>08.00–09.40</time></p><p>Latihan dan penguatan konsep</p></div>
-            </li>
-            <li class="week"><h3>Pekan 2</h3>
-              <div class="day"><p class="day__date">Sabtu, 16 Januari 2027 <time>08.00–14.40</time></p><p>Aljabar, Persamaan, dan Fungsi</p></div>
-              <div class="day day--sun"><p class="day__date">Minggu, 17 Januari 2027 <time>08.00–09.40</time></p><p>Grafik dan Aplikasi Matematika</p></div>
-            </li>
-            <li class="week"><h3>Pekan 3</h3>
-              <div class="day"><p class="day__date">Sabtu, 23 Januari 2027 <time>08.00–14.40</time></p><p>Rasio, Persentase, dan Matematika Keuangan</p></div>
-              <div class="day day--sun"><p class="day__date">Minggu, 24 Januari 2027 <time>08.00–09.40</time></p><p>Diskusi Studi Kasus Bisnis</p></div>
-            </li>
-            <li class="week"><h3>Pekan 4</h3>
-              <div class="day"><p class="day__date">Sabtu, 30 Januari 2027 <time>08.00–14.40</time></p><p>Penerapan Matematika Bisnis dan Pemecahan Masalah</p></div>
-              <div class="day day--final"><p class="day__date">Minggu, 31 Januari 2027 <time>08.00–11.40</time></p><p>Ulasan Materi, Kuis, dan Ujian Akhir + Penutupan</p></div>
+            <li class="siap-week"><h3>Pekan 4</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 30 Januari 2027 <time>08.00–14.40</time></p><p>Matematika (2 JP) + Fisika (2 JP) + Kimia (2 JP)</p></div>
+              <div class="siap-day siap-day--final"><p class="siap-day__date">Minggu, 31 Januari 2027 <time>08.00–11.40</time></p><p>Ujian Akhir + Penutupan</p></div>
             </li>
           </ol>
         </div>
-        <p class="total">Total: 30 jam sinkron (kelas langsung daring) + 15 jam asinkron (video belajar mandiri lewat Edunex ITB) = 45 jam, setara 1 SKS.</p>
+        <div class="siap-panel" id="j-sbm" role="tabpanel" aria-labelledby="tab-j-sbm" data-panel="sbm" hidden>
+          <ol class="siap-weeks">
+            <li class="siap-week"><h3>Pekan 1</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 09 Januari 2027 <time>08.00–14.40</time></p><p>Fondasi Berpikir Kuantitatif</p></div>
+              <div class="siap-day siap-day--sun"><p class="siap-day__date">Minggu, 10 Januari 2027 <time>08.00–09.40</time></p><p>Latihan dan penguatan konsep</p></div>
+            </li>
+            <li class="siap-week"><h3>Pekan 2</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 16 Januari 2027 <time>08.00–14.40</time></p><p>Aljabar, Persamaan, dan Fungsi</p></div>
+              <div class="siap-day siap-day--sun"><p class="siap-day__date">Minggu, 17 Januari 2027 <time>08.00–09.40</time></p><p>Grafik dan Aplikasi Matematika</p></div>
+            </li>
+            <li class="siap-week"><h3>Pekan 3</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 23 Januari 2027 <time>08.00–14.40</time></p><p>Rasio, Persentase, dan Matematika Keuangan</p></div>
+              <div class="siap-day siap-day--sun"><p class="siap-day__date">Minggu, 24 Januari 2027 <time>08.00–09.40</time></p><p>Diskusi Studi Kasus Bisnis</p></div>
+            </li>
+            <li class="siap-week"><h3>Pekan 4</h3>
+              <div class="siap-day"><p class="siap-day__date">Sabtu, 30 Januari 2027 <time>08.00–14.40</time></p><p>Penerapan Matematika Bisnis dan Pemecahan Masalah</p></div>
+              <div class="siap-day siap-day--final"><p class="siap-day__date">Minggu, 31 Januari 2027 <time>08.00–11.40</time></p><p>Ulasan Materi, Kuis, dan Ujian Akhir + Penutupan</p></div>
+            </li>
+          </ol>
+        </div>
+        <p class="siap-total">Total: 30 jam sinkron (kelas langsung daring) + 15 jam asinkron (video belajar mandiri lewat Edunex ITB) = 45 jam, setara 1 SKS.</p>
       </section>
 
-      <section id="biaya" class="q q--navy" aria-labelledby="h-biaya">
-        <h2 id="h-biaya" class="q__title">Berapa biayanya, dan bagaimana mendaftar?</h2>
-        <div class="prices">
-          <div class="price">
+      <section id="biaya" class="siap-q siap-q--navy" aria-labelledby="h-biaya">
+        <h2 id="h-biaya" class="siap-q__title">Berapa biayanya, dan bagaimana mendaftar?</h2>
+        <div class="siap-prices">
+          <div class="siap-price">
             <h3>Kelas Reguler</h3>
-            <p class="price__num">Rp1.500.000</p>
-            <p class="price__lang">Bahasa Indonesia, per peserta</p>
+            <p class="siap-price__num">Rp1.500.000</p>
+            <p class="siap-price__lang">Bahasa Indonesia, per peserta</p>
           </div>
-          <div class="price">
+          <div class="siap-price">
             <h3>Kelas Internasional</h3>
-            <p class="price__num">Rp2.000.000</p>
-            <p class="price__lang">Bahasa Inggris, per peserta</p>
+            <p class="siap-price__num">Rp2.000.000</p>
+            <p class="siap-price__lang">Bahasa Inggris, per peserta</p>
           </div>
         </div>
-        <div class="promo">
-          <p class="promo__title">Pilih promo potongan Rp500.000</p>
+        <div class="siap-promo" id="promo">
+          <p class="siap-promo__title">Pilih promo potongan Rp500.000</p>
           <ul>
             <li>Potongan Mitra</li>
-            <li class="promo__eb">Potongan Daftar Awal (early bird), hingga 05 Desember 2026<span class="when-ended" hidden>sudah berakhir</span></li>
+            <li class="siap-promo__eb">Potongan Daftar Awal (early bird), hingga 05 Desember 2026<span class="siap-when-ended" hidden>sudah berakhir</span></li>
           </ul>
-          <p class="promo__note">Berlaku salah satu skema potongan per peserta. Tidak dapat digabungkan.</p>
+          <p class="siap-promo__note">Berlaku salah satu skema potongan per peserta. Tidak dapat digabungkan.</p>
         </div>
-        <ul class="format">
+        <ul class="siap-format">
           <li>Zoom Webinar + ruang diskusi kelompok</li>
           <li>Zoom + Edunex ITB</li>
           <li>Maks. 500 peserta (kelas paralel)</li>
         </ul>
 
-        <h3 class="sub sub--light">Cara pendaftaran</h3>
-        <ol class="steps">
+        <h3 class="siap-sub siap-sub--light">Cara pendaftaran</h3>
+        <ol class="siap-steps">
           <li><time>30 Nov–14 Des 2026</time><strong>Pendaftaran</strong><span>Isi formulir dan pilih kelas.</span></li>
           <li><time>14–30 Des 2026</time><strong>Verifikasi</strong><span>Pemeriksaan data dan pembayaran.</span></li>
           <li><time>30 Des 2026–08 Jan 2027</time><strong>Persiapan kelas</strong><span>Penetapan dan pengarahan peserta sebelum kelas dimulai.</span></li>
         </ol>
 
-        <div class="pay">
-          <p class="pay__label">Bayar lewat Virtual Account Bank Mandiri, atas nama SIAP ITB</p>
-          <div class="pay__row">
-            <p class="pay__num" id="va">8896 9600 1210 2026</p>
-            <button type="button" class="btn btn--small" data-copy="8896960012102026">
-              <svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Salin nomor</span>
+        <div class="siap-pay">
+          <p class="siap-pay__label">Bayar lewat Virtual Account Bank Mandiri, atas nama SIAP ITB</p>
+          <div class="siap-pay__row">
+            <p class="siap-pay__num" id="va">8896 9600 1210 2026</p>
+            <button type="button" class="siap-btn siap-btn--small" data-copy="8896960012102026">
+              <svg class="siap-ic" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Salin nomor</span>
             </button>
           </div>
-          <p class="pay__status" role="status" aria-live="polite"></p>
+          <p class="siap-pay__status" role="status" aria-live="polite"></p>
         </div>
 
-        <div class="reg-open">
-          <div class="cta-row">
-            <a class="btn btn--mint" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Buka formulir pendaftaran</a>
+        <div class="siap-reg-open">
+          <div class="siap-cta-row">
+            <a class="siap-btn siap-btn--mint" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Buka formulir pendaftaran</a>
           </div>
         </div>
-        <div class="reg-closed" hidden><p class="closed-note">Pendaftaran sudah ditutup pada 14 Desember 2026.</p></div>
+        <div class="siap-reg-closed" hidden><p class="siap-closed-note">Pendaftaran sudah ditutup pada 14 Desember 2026.</p></div>
       </section>
 
-      <section id="evaluasi" class="q" aria-labelledby="h-evaluasi">
-        <h2 id="h-evaluasi" class="q__title">Bagaimana kamu dinilai, dan apa yang kamu bawa pulang?</h2>
-        <div class="prose"><p>SIAP ITB memiliki sistem evaluasi berbasis performa nyata, bukan sekadar kehadiran.</p></div>
+      <section id="evaluasi" class="siap-q" aria-labelledby="h-evaluasi">
+        <h2 id="h-evaluasi" class="siap-q__title">Bagaimana kamu dinilai, dan apa yang kamu bawa pulang?</h2>
+        <div class="siap-prose"><p>SIAP ITB memiliki sistem evaluasi berbasis performa nyata, bukan sekadar kehadiran.</p></div>
 
-        <div class="weights" role="img" aria-label="Bobot penilaian: ujian akhir 60 persen, kuis dan tugas 20 persen, kehadiran dan keaktifan 20 persen">
-          <span class="weights__bar weights__bar--exam" style="--w:60"></span><span class="weights__bar weights__bar--quiz" style="--w:20"></span><span class="weights__bar weights__bar--att" style="--w:20"></span>
+        <div class="siap-weights" role="img" aria-label="Bobot penilaian: ujian akhir 60 persen, kuis dan tugas 20 persen, kehadiran dan keaktifan 20 persen">
+          <span class="siap-weights__bar siap-weights__bar--exam" style="--w:60"></span><span class="siap-weights__bar siap-weights__bar--quiz" style="--w:20"></span><span class="siap-weights__bar siap-weights__bar--att" style="--w:20"></span>
         </div>
-        <dl class="grades">
-          <div class="grade grade--exam"><dt><span class="grade__pct">60%</span> Ujian akhir</dt><dd>Latihan tes PKA, semua materi, 120 menit, pada 31 Januari 2027.</dd></div>
-          <div class="grade grade--quiz"><dt><span class="grade__pct">20%</span> Kuis dan tugas</dt><dd>Dikerjakan saat belajar mandiri lewat video.</dd></div>
-          <div class="grade grade--att"><dt><span class="grade__pct">20%</span> Kehadiran dan keaktifan</dt><dd>Minimal hadir di 80% kelas langsung.</dd></div>
+        <dl class="siap-grades">
+          <div class="siap-grade siap-grade--exam"><dt><span class="siap-grade__pct">60%</span> Ujian akhir</dt><dd>Latihan tes PKA, semua materi, 120 menit, pada 31 Januari 2027.</dd></div>
+          <div class="siap-grade siap-grade--quiz"><dt><span class="siap-grade__pct">20%</span> Kuis dan tugas</dt><dd>Dikerjakan saat belajar mandiri lewat video.</dd></div>
+          <div class="siap-grade siap-grade--att"><dt><span class="siap-grade__pct">20%</span> Kehadiran dan keaktifan</dt><dd>Minimal hadir di 80% kelas langsung.</dd></div>
         </dl>
 
-        <h3 class="sub">Melalui SIAP ITB, kamu mendapatkan bukti nyata kemampuan akademik</h3>
-        <ul class="earn">
+        <h3 class="siap-sub">Melalui SIAP ITB, kamu mendapatkan bukti nyata kemampuan akademik</h3>
+        <ul class="siap-earn">
           <li><h4>Lencana Digital (Open Badge)</h4><p>Dapat dibagikan di LinkedIn dan portofolio digital sebagai bukti kemampuan akademik setara standar perguruan tinggi teknik terbaik Indonesia.</p></li>
           <li><h4>Sertifikat Keikutsertaan Resmi</h4><p>Dari Institut Teknologi Bandung sebagai pengakuan bahwa kamu telah menyelesaikan program akademik dengan standar perguruan tinggi teknik terbaik Indonesia.</p></li>
-          <li class="earn--sks"><h4>Skema Perolehan Kredit</h4><p>Pengakuan 1 SKS yang dapat dikonversi jika kamu diterima di ITB. Nilai SIAP ITB-mu tidak hilang, tapi menjadi bekal akademik sejak hari pertama kuliah.</p><p class="small">Untuk mendapatkan pengakuan SKS, ujian akhir harus dilakukan secara luring (tatap muka).</p></li>
+          <li class="siap-earn--sks"><h4>Skema Perolehan Kredit</h4><p>Pengakuan 1 SKS yang dapat dikonversi jika kamu diterima di ITB. Nilai SIAP ITB-mu tidak hilang, tapi menjadi bekal akademik sejak hari pertama kuliah.</p><p class="siap-small">Untuk mendapatkan pengakuan SKS, ujian akhir harus dilakukan secara luring (tatap muka).</p></li>
         </ul>
-        <p class="legal">Setara 45 jam pembelajaran · Permendikbudristek No. 12/2024 · Permendikbud No. 53/2023</p>
+        <p class="siap-legal">Setara 45 jam pembelajaran · Permendikbudristek No. 12/2024 · Permendikbud No. 53/2023</p>
       </section>
 
-      <section id="pengajar" class="q" aria-labelledby="h-pengajar">
-        <h2 id="h-pengajar" class="q__title">Siapa yang mengajar?</h2>
-        <div class="prose">
+      <section id="pengajar" class="siap-q" aria-labelledby="h-pengajar">
+        <h2 id="h-pengajar" class="siap-q__title">Siapa yang mengajar?</h2>
+        <div class="siap-prose">
           <p>SIAP ITB diajarkan oleh dosen ITB aktif yang juga mengampu mata kuliah Tahun Pertama, didampingi oleh asisten.</p>
-          <p class="small">Dikoordinasikan oleh Direktorat Persiapan Bersama ITB.</p>
+          <p class="siap-small">Dikoordinasikan oleh Direktorat Persiapan Bersama ITB.</p>
         </div>
       </section>
 
-      <section id="beasiswa" class="q q--mint" aria-labelledby="h-beasiswa">
-        <h2 id="h-beasiswa" class="q__title">Ada beasiswa?</h2>
-        <div class="prose">
+      <section id="beasiswa" class="siap-q siap-q--mint" aria-labelledby="h-beasiswa">
+        <h2 id="h-beasiswa" class="siap-q__title">Ada beasiswa?</h2>
+        <div class="siap-prose">
           <p><strong>Ada.</strong> SIAP ITB menyediakan beasiswa penuh bagi peserta yang memenuhi persyaratan. Kuota terbatas. Peserta penerima beasiswa tidak dikenakan biaya keikutsertaan program.</p>
         </div>
-        <div class="split">
+        <div class="siap-split">
           <div>
-            <h3 class="sub">Lampirkan salah satu dokumen berikut</h3>
-            <ul class="ticks ticks--dark">
-              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>SKTM (Surat Keterangan Tidak Mampu)</li>
-              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Bukti terdaftar di DTKS (Data Terpadu Kesejahteraan Sosial)</li>
-              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Bukti terdaftar sebagai penerima PKH (Program Keluarga Harapan)</li>
+            <h3 class="siap-sub">Lampirkan salah satu dokumen berikut</h3>
+            <ul class="siap-ticks siap-ticks--dark">
+              <li><svg class="siap-ic" aria-hidden="true"><use href="#i-check"/></svg>SKTM (Surat Keterangan Tidak Mampu)</li>
+              <li><svg class="siap-ic" aria-hidden="true"><use href="#i-check"/></svg>Bukti terdaftar di DTKS (Data Terpadu Kesejahteraan Sosial)</li>
+              <li><svg class="siap-ic" aria-hidden="true"><use href="#i-check"/></svg>Bukti terdaftar sebagai penerima PKH (Program Keluarga Harapan)</li>
             </ul>
-            <p class="small">Dokumen yang dilampirkan akan diverifikasi oleh panitia.</p>
+            <p class="siap-small">Dokumen yang dilampirkan akan diverifikasi oleh panitia.</p>
           </div>
           <div>
-            <h3 class="sub">Persyaratan pengajuan</h3>
-            <ol class="numbered">
+            <h3 class="siap-sub">Persyaratan pengajuan</h3>
+            <ol class="siap-numbered">
               <li>Terdaftar sebagai siswa SMA/MA sederajat.</li>
               <li>Melampirkan salah satu dokumen bukti kondisi keterbatasan ekonomi di samping.</li>
               <li>Mengisi pendaftaran sebelum kuota beasiswa terpenuhi.</li>
@@ -375,9 +382,9 @@
         </div>
       </section>
 
-      <section id="faq" class="q" aria-labelledby="h-faq">
-        <h2 id="h-faq" class="q__title">Masih ada yang mau ditanyakan?</h2>
-        <div class="faq">
+      <section id="faq" class="siap-q" aria-labelledby="h-faq">
+        <h2 id="h-faq" class="siap-q__title">Masih ada yang mau ditanyakan?</h2>
+        <div class="siap-faq">
           <details>
             <summary>Siswa SMA kelas berapa yang bisa ikut SIAP ITB?</summary>
             <p>Semua tingkatan: Kelas X, XI, maupun XII. Kurikulum dirancang berbasis materi SMA Kelas X–XII Kurikulum Merdeka sehingga relevan untuk semua jenjang. Tidak ada prasyarat khusus.</p>
@@ -385,7 +392,7 @@
           <details>
             <summary>Apakah siswa SMA bisa mendapatkan 1 SKS?</summary>
             <p>Bagi siswa SMA yang lulus, tersedia skema perolehan kredit: pengakuan 1 SKS yang dapat dikonversi jika kamu diterima di ITB. Siswa SMA yang lulus mendapatkan Lencana Digital (Open Badge) dan sertifikat keikutsertaan resmi dari Direktorat Persiapan Bersama ITB.</p>
-            <p class="small">Untuk mendapatkan pengakuan SKS, ujian akhir harus dilakukan secara luring.</p>
+            <p class="siap-small">Untuk mendapatkan pengakuan SKS, ujian akhir harus dilakukan secara luring.</p>
           </details>
           <details>
             <summary>Apakah kelasnya luring atau daring?</summary>
@@ -407,77 +414,76 @@
         </div>
       </section>
 
-      <section id="brosur" class="q" aria-labelledby="h-brosur">
-        <h2 id="h-brosur" class="q__title">Mau lihat brosurnya?</h2>
-        <div class="prose"><p>Dua halaman brosur resmi SIAP ITB 2027. Simpan atau bagikan ke teman dan orang tuamu.</p></div>
-        <div class="brochure">
-          <button type="button" class="brochure__page" data-view="0">
+      <section id="brosur" class="siap-q" aria-labelledby="h-brosur">
+        <h2 id="h-brosur" class="siap-q__title">Mau lihat brosurnya?</h2>
+        <div class="siap-prose"><p>Dua halaman brosur resmi SIAP ITB 2027. Simpan atau bagikan ke teman dan orang tuamu.</p></div>
+        <div class="siap-brochure">
+          <button type="button" class="siap-brochure__page" data-view="0">
             <img src="assets/img/brosur-1-sm.jpg" width="900" height="675" alt="Brosur SIAP ITB 2027 halaman 1: Penasaran rasanya kuliah di ITB" loading="lazy">
-            <span class="brochure__cap"><svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>Halaman 1</span>
+            <span class="siap-brochure__cap"><svg class="siap-ic" aria-hidden="true"><use href="#i-expand"/></svg>Halaman 1</span>
           </button>
-          <button type="button" class="brochure__page" data-view="1">
+          <button type="button" class="siap-brochure__page" data-view="1">
             <img src="assets/img/brosur-2-sm.jpg" width="900" height="675" alt="Brosur SIAP ITB 2027 halaman 2: Rincian kegiatan" loading="lazy">
-            <span class="brochure__cap"><svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>Halaman 2</span>
+            <span class="siap-brochure__cap"><svg class="siap-ic" aria-hidden="true"><use href="#i-expand"/></svg>Halaman 2</span>
           </button>
         </div>
-        <a class="btn btn--line" href="assets/Brosur_SIAP_ITB_2027.pdf" download>
-          <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Unduh brosur (PDF, 4,7 MB)
+        <a class="siap-btn siap-btn--line" href="assets/Brosur_SIAP_ITB_2027.pdf" download>
+          <svg class="siap-ic" aria-hidden="true"><use href="#i-download"/></svg>Unduh brosur (PDF, 4,7 MB)
         </a>
       </section>
     </div>
   </div>
 
-  <section id="daftar" class="close" aria-labelledby="h-daftar">
-    <div class="wrap close__in">
+  <section id="daftar" class="siap-close" aria-labelledby="h-daftar">
+    <div class="siap-wrap siap-close__in">
       <div>
-        <h2 id="h-daftar" class="close__title">Kamu tidak perlu menunggu diterima di ITB untuk merasakan ITB.</h2>
-        <p class="close__lede">4 pekan di SIAP ITB bisa mengubah cara kamu memandang masa depanmu.</p>
-        <div class="reg-open">
-          <div class="cta-row">
-            <a class="btn btn--mint" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Internasional <span class="btn__price">Rp2.000.000</span></a>
-            <a class="btn btn--ghost" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Reguler <span class="btn__price">Rp1.500.000</span></a>
+        <h2 id="h-daftar" class="siap-close__title">Kamu tidak perlu menunggu diterima di ITB untuk merasakan ITB.</h2>
+        <p class="siap-close__lede">4 pekan di SIAP ITB bisa mengubah cara kamu memandang masa depanmu.</p>
+        <div class="siap-reg-open">
+          <div class="siap-cta-row">
+            <a class="siap-btn siap-btn--mint" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Internasional <span class="siap-btn__price">Rp2.000.000</span></a>
+            <a class="siap-btn siap-btn--ghost" href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">Daftar Kelas Reguler <span class="siap-btn__price">Rp1.500.000</span></a>
           </div>
-          <p class="close__dates">
-            <span class="when-early">Daftar awal: paling lambat 05 Desember 2026.<br></span>
+          <p class="siap-close__dates">
+            <span class="siap-when-early">Daftar awal: paling lambat 05 Desember 2026.<br></span>
             Pendaftaran terakhir: 14 Desember 2026. Kuota terbatas, segera amankan tempatmu.
           </p>
-          <p class="close__link">Kamu juga bisa langsung membuka <a href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">formulir pendaftaran SIAP ITB 2027</a>.</p>
+          <p class="siap-close__link">Kamu juga bisa langsung membuka <a href="https://bit.ly/Pendaftaran_SIAP_ITB_2027" target="_blank" rel="noopener">formulir pendaftaran SIAP ITB 2027</a>.</p>
         </div>
-        <div class="reg-closed" hidden><p class="closed-note">Pendaftaran SIAP ITB 2027 sudah ditutup pada 14 Desember 2026.</p></div>
+        <div class="siap-reg-closed" hidden><p class="siap-closed-note">Pendaftaran SIAP ITB 2027 sudah ditutup pada 14 Desember 2026.</p></div>
       </div>
-      <div id="kontak" class="contacts">
+      <div id="kontak" class="siap-contacts">
         <h3>Tanya langsung ke panitia</h3>
         <ul>
-          <li><a href="https://wa.me/6281312703355" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp Randi<strong>0813-1270-3355</strong></span></a></li>
-          <li><a href="https://wa.me/6281313782804" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp Galuh<strong>0813-1378-2804</strong></span></a></li>
-          <li><a href="https://www.instagram.com/ditsama.itb/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><span>Instagram<strong>@ditsama.itb</strong></span></a></li>
+          <li><a href="https://wa.me/6281312703355" target="_blank" rel="noopener"><svg class="siap-ic" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp Randi<strong>0813-1270-3355</strong></span></a></li>
+          <li><a href="https://wa.me/6281313782804" target="_blank" rel="noopener"><svg class="siap-ic" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp Galuh<strong>0813-1378-2804</strong></span></a></li>
+          <li><a href="https://www.instagram.com/ditsama.itb/" target="_blank" rel="noopener"><svg class="siap-ic" aria-hidden="true"><use href="#i-camera"/></svg><span>Instagram<strong>@ditsama.itb</strong></span></a></li>
         </ul>
       </div>
     </div>
   </section>
+<dialog class="siap-viewer" aria-label="Brosur SIAP ITB 2027">
+  <div class="siap-viewer__bar">
+    <p class="siap-viewer__count" aria-live="polite">Halaman <span data-page>1</span> dari 2</p>
+    <a class="siap-viewer__btn" href="assets/Brosur_SIAP_ITB_2027.pdf" download><svg class="siap-ic" aria-hidden="true"><use href="#i-download"/></svg><span>PDF</span></a>
+    <button type="button" class="siap-viewer__btn" data-close aria-label="Tutup brosur" autofocus><svg class="siap-ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="siap-viewer__stage">
+    <button type="button" class="siap-viewer__nav siap-viewer__nav--prev" data-step="-1" aria-label="Halaman sebelumnya"><svg class="siap-ic" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <img class="siap-viewer__img" src="assets/img/brosur-1.jpg" alt="Brosur SIAP ITB 2027 halaman 1" width="1600" height="1200" loading="lazy">
+    <p class="siap-viewer__state" data-loading>Memuat halaman brosur…</p>
+    <p class="siap-viewer__state" data-error hidden>Halaman brosur gagal dimuat. <a href="assets/Brosur_SIAP_ITB_2027.pdf" download>Unduh PDF-nya saja</a>.</p>
+    <button type="button" class="siap-viewer__nav siap-viewer__nav--next" data-step="1" aria-label="Halaman berikutnya"><svg class="siap-ic" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </div>
+</dialog>
 </main>
 
 <!-- Integration: remove this <footer> when the page is placed inside the Ditsama site template. -->
-<footer class="site-foot">
-  <div class="wrap site-foot__in">
+<footer class="siap-site-foot">
+  <div class="siap-wrap siap-site-foot__in">
     <p>Diselenggarakan oleh <strong>Direktorat Persiapan Bersama, Institut Teknologi Bandung</strong></p>
     <p>Jadwal dapat berubah. Ikuti info resmi panitia.</p>
   </div>
 </footer>
-
-<dialog class="viewer" aria-label="Brosur SIAP ITB 2027">
-  <div class="viewer__bar">
-    <p class="viewer__count" aria-live="polite">Halaman <span data-page>1</span> dari 2</p>
-    <a class="viewer__btn" href="assets/Brosur_SIAP_ITB_2027.pdf" download><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span>PDF</span></a>
-    <button type="button" class="viewer__btn" data-close aria-label="Tutup brosur" autofocus><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
-  </div>
-  <div class="viewer__stage">
-    <button type="button" class="viewer__nav viewer__nav--prev" data-step="-1" aria-label="Halaman sebelumnya"><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg></button>
-    <img class="viewer__img" src="assets/img/brosur-1.jpg" alt="Brosur SIAP ITB 2027 halaman 1" width="1600" height="1200" loading="lazy">
-    <p class="viewer__state" data-loading>Memuat halaman brosur…</p>
-    <p class="viewer__state" data-error hidden>Halaman brosur gagal dimuat. <a href="assets/Brosur_SIAP_ITB_2027.pdf" download>Unduh PDF-nya saja</a>.</p>
-    <button type="button" class="viewer__nav viewer__nav--next" data-step="1" aria-label="Halaman berikutnya"><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></button>
-  </div>
-</dialog>
 </body>
 </html>

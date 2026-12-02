@@ -17,16 +17,16 @@
   const state = stateFor(now);
 
   if (state !== "early") {
-    document.querySelectorAll(".when-early").forEach((el) => (el.hidden = true));
-    document.querySelectorAll(".when-ended").forEach((el) => (el.hidden = false));
-    document.querySelectorAll(".promo__eb").forEach((el) => el.classList.add("is-ended"));
+    document.querySelectorAll(".siap-when-early").forEach((el) => (el.hidden = true));
+    document.querySelectorAll(".siap-when-ended").forEach((el) => (el.hidden = false));
+    document.querySelectorAll(".siap-promo__eb").forEach((el) => el.classList.add("siap-is-ended"));
   }
   if (state === "closed") {
-    document.querySelectorAll(".reg-open").forEach((el) => (el.hidden = true));
-    document.querySelectorAll(".reg-closed").forEach((el) => (el.hidden = false));
+    document.querySelectorAll(".siap-reg-open").forEach((el) => (el.hidden = true));
+    document.querySelectorAll(".siap-reg-closed").forEach((el) => (el.hidden = false));
   }
 
-  /* Track tabs: Saintek or SBM & FSRD. Both tablists (curriculum and schedule) share one choice. */
+  /* Track tabs: Saintek or SBM. Both tablists (curriculum and schedule) share one choice. */
   const tablists = [...document.querySelectorAll("[data-tabs]")];
   const setTrack = (track, focusIn) => {
     tablists.forEach((list) => {
@@ -56,8 +56,8 @@
   });
 
   /* Question index: mark the section being read. */
-  const navLinks = [...document.querySelectorAll(".qnav__list a")];
-  const navList = document.querySelector(".qnav__list");
+  const navLinks = [...document.querySelectorAll(".siap-qnav__list a")];
+  const navList = document.querySelector(".siap-qnav__list");
   const byId = new Map(navLinks.map((a) => [a.hash.slice(1), a]));
   const setCurrent = (id) => {
     navLinks.forEach((a) => a.removeAttribute("aria-current"));
@@ -84,7 +84,7 @@
   /* Copy the virtual account number. */
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     const label = btn.querySelector("[data-copy-label]");
-    const status = btn.closest(".pay").querySelector(".pay__status");
+    const status = btn.closest(".siap-pay").querySelector(".siap-pay__status");
     btn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(btn.dataset.copy);
@@ -102,13 +102,13 @@
   });
 
   /* Brochure viewer. */
-  const viewer = document.querySelector(".viewer");
+  const viewer = document.querySelector(".siap-viewer");
   if (viewer && typeof viewer.showModal === "function") {
     const pages = [
       { src: "assets/img/brosur-1.jpg", alt: "Brosur SIAP ITB 2027 halaman 1: Penasaran rasanya kuliah di ITB" },
       { src: "assets/img/brosur-2.jpg", alt: "Brosur SIAP ITB 2027 halaman 2: Rincian kegiatan" },
     ];
-    const img = viewer.querySelector(".viewer__img");
+    const img = viewer.querySelector(".siap-viewer__img");
     const loading = viewer.querySelector("[data-loading]");
     const error = viewer.querySelector("[data-error]");
     const count = viewer.querySelector("[data-page]");
@@ -124,12 +124,12 @@
       next.disabled = index === pages.length - 1;
       error.hidden = true;
       loading.hidden = false;
-      img.classList.add("is-loading");
+      img.classList.add("siap-is-loading");
       img.alt = pages[index].alt;
       img.src = pages[index].src;
       if (img.complete && img.naturalWidth) done();
     };
-    const done = () => { loading.hidden = true; img.classList.remove("is-loading"); };
+    const done = () => { loading.hidden = true; img.classList.remove("siap-is-loading"); };
     img.addEventListener("load", done);
     img.addEventListener("error", () => { loading.hidden = true; error.hidden = false; });
 
