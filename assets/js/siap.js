@@ -105,8 +105,8 @@
   const viewer = document.querySelector(".siap-viewer");
   if (viewer && typeof viewer.showModal === "function") {
     const pages = [
-      { src: "assets/img/brosur-1.jpg", alt: "Brosur SIAP ITB 2027 halaman 1: Penasaran rasanya kuliah di ITB" },
-      { src: "assets/img/brosur-2.jpg", alt: "Brosur SIAP ITB 2027 halaman 2: Rincian kegiatan" },
+      { src: "assets/img/brosur-1.jpg?v=2", alt: "Brosur SIAP ITB 2027 halaman 1: Penasaran rasanya kuliah di ITB" },
+      { src: "assets/img/brosur-2.jpg?v=2", alt: "Brosur SIAP ITB 2027 halaman 2: Rincian kegiatan" },
     ];
     const img = viewer.querySelector(".siap-viewer__img");
     const loading = viewer.querySelector("[data-loading]");
