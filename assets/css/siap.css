@@ -242,7 +242,7 @@ html { scrollbar-color: #9fb0c4 transparent; }
 .siap-grade--quiz .siap-grade__pct { color: var(--blue); }
 .siap-grade--att .siap-grade__pct { color: var(--slate); }
 .siap-grade dd { margin: 6px 0 0; font-size: 0.95rem; }
-.siap-earn { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.siap-earn { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .siap-earn li { border-top: 2px solid var(--navy); padding-top: 14px; }
 .siap-earn h4 { color: var(--navy); font-size: 1.125rem; font-weight: 700; margin-bottom: 8px; }
 .siap-earn p { font-size: 0.9375rem; }
