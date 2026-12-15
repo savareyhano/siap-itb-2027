@@ -105,8 +105,11 @@
   const viewer = document.querySelector(".siap-viewer");
   if (viewer && typeof viewer.showModal === "function") {
     const pages = [
-      { src: "assets/img/brosur-1.jpg?v=2", alt: "Brosur SIAP ITB 2027 halaman 1: Penasaran rasanya kuliah di ITB" },
-      { src: "assets/img/brosur-2.jpg?v=2", alt: "Brosur SIAP ITB 2027 halaman 2: Rincian kegiatan" },
+      { src: "assets/img/brosur-rev-1.jpg", alt: "Poster SIAP ITB 2027: pendaftaran diperpanjang hingga 24 Desember 2026" },
+      { src: "assets/img/brosur-rev-2.jpg", alt: "Brosur SIAP ITB 2027 bagian 1: Penasaran rasanya kuliah di ITB, alasan ikut, dan siapa yang cocok" },
+      { src: "assets/img/brosur-rev-3.jpg", alt: "Brosur SIAP ITB 2027 bagian 2: biaya program, promo potongan, dan cara daftar" },
+      { src: "assets/img/brosur-rev-4.jpg", alt: "Brosur SIAP ITB 2027 bagian 3: rincian kegiatan, jam kelas, dan materi" },
+      { src: "assets/img/brosur-rev-5.jpg", alt: "Brosur SIAP ITB 2027 bagian 4: cara penilaian, cara pendaftaran, dan rekening pembayaran" },
     ];
     const img = viewer.querySelector(".siap-viewer__img");
     const loading = viewer.querySelector("[data-loading]");

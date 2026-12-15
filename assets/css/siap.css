@@ -270,7 +270,7 @@ html { scrollbar-color: #9fb0c4 transparent; }
 .siap-faq details p.small { margin-top: -8px; }
 
 /* Brochure */
-.siap-brochure { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.siap-brochure { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 24px; align-items: start; }
 .siap-brochure__page { position: relative; padding: 0; border: 1px solid var(--line); border-radius: var(--r-m); background: #fff; overflow: hidden; transition: border-color .2s ease-out, box-shadow .2s ease-out; }
 .siap-brochure__page img { width: 100%; transition: transform .35s ease-out; }
 .siap-brochure__page:hover { border-color: var(--blue); box-shadow: 0 10px 24px -14px rgba(15, 23, 42, .28); }
@@ -348,7 +348,7 @@ html { scrollbar-color: #9fb0c4 transparent; }
   .siap-diff__item--lead img { min-height: 0; aspect-ratio: 616 / 264; }
   .siap-diff__item--lead > div { padding: 20px 22px 24px; }
   .siap-weeks { grid-template-columns: 1fr; }
-  .siap-brochure { grid-template-columns: 1fr; }
+  .siap-brochure { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .siap-cta-row .siap-btn { width: 100%; justify-content: space-between; }
   .siap-q--navy, .siap-q--mint { margin-inline: calc(-1 * clamp(20px, 4vw, 40px)); border-radius: 0; }
   .siap-brand__text strong { font-size: 0.85rem; }

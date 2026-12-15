@@ -89,7 +89,7 @@ OUT.mkdir(exist_ok=True)
 (OUT / "preview.html").write_text(page + script, encoding="utf-8")
 used = set(re.findall(re.escape(UPLOADS) + r"([\w.-]+)", page + script))
 shutil.rmtree(OUT / "media", ignore_errors=True); (OUT / "media").mkdir()
-for f in [*(REPO / "assets/img").iterdir(), REPO / "assets/Brosur_SIAP_ITB_2027.pdf"]:
+for f in [*(REPO / "assets/img").iterdir(), *(REPO / "assets").glob("*.pdf")]:
     if name(f.name) in used:
         shutil.copy(f, OUT / "media" / name(f.name)); used.discard(name(f.name))
 assert not used, used
