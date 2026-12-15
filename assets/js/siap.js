@@ -81,7 +81,7 @@
     order.forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
   }
 
-  /* Copy the virtual account number. */
+  /* Copy the Bank Mandiri account number. */
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     const label = btn.querySelector("[data-copy-label]");
     const status = btn.closest(".siap-pay").querySelector(".siap-pay__status");
@@ -89,7 +89,7 @@
       try {
         await navigator.clipboard.writeText(btn.dataset.copy);
         label.textContent = "Tersalin";
-        status.textContent = "Nomor virtual account sudah disalin.";
+        status.textContent = "Nomor rekening sudah disalin.";
       } catch {
         const range = document.createRange();
         range.selectNodeContents(document.getElementById("va"));
