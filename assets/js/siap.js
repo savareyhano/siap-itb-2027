@@ -3,13 +3,13 @@
 
   /* Registration state by date, in WIB (UTC+7). */
   const EARLY_BIRD_END = Date.UTC(2026, 11, 5, 17); // 06 Des 2026 00.00 WIB
-  const REG_END = Date.UTC(2026, 11, 14, 17);       // 15 Des 2026 00.00 WIB
+  const REG_END = Date.UTC(2026, 11, 24, 17);       // 25 Des 2026 00.00 WIB
   const stateFor = (t) => (t >= REG_END ? "closed" : t >= EARLY_BIRD_END ? "open" : "early");
 
   console.assert(stateFor(Date.UTC(2026, 11, 5, 16, 59)) === "early", "05 Des 23.59 WIB is early bird");
   console.assert(stateFor(Date.UTC(2026, 11, 5, 17)) === "open", "06 Des WIB ends early bird");
-  console.assert(stateFor(Date.UTC(2026, 11, 14, 16, 59)) === "open", "14 Des 23.59 WIB still open");
-  console.assert(stateFor(Date.UTC(2026, 11, 14, 17)) === "closed", "15 Des WIB is closed");
+  console.assert(stateFor(Date.UTC(2026, 11, 24, 16, 59)) === "open", "24 Des 23.59 WIB still open");
+  console.assert(stateFor(Date.UTC(2026, 11, 24, 17)) === "closed", "25 Des WIB is closed");
 
   // ?hari=YYYY-MM-DD previews the page on another date (for checking before publishing).
   const preview = new URLSearchParams(location.search).get("hari");
